@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskora | Make Today Count</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Taskora.</h1>
+        <p class="subtitle" >Make Today Count.</p>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="What needs to be done?"
+            >
+            <button id="add-btn">Add Task</button>
+        </div>
+
+        <div class="stats">
+            <div>Total: <span id="total-count">0</span></div>
+            <div>Pending: <span id="pending-count">0</span></div>
+            <div>Completed: <span id="completed-count">0</span></div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" data-filter="all">All Tasks</button>
+            <button class="tab" data-filter="pending">Pending</button>
+            <button class="tab" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="todo-list"></ul>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
